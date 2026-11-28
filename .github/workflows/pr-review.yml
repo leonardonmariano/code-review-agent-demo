@@ -23,8 +23,8 @@ jobs:
     steps:
       - name: AI Review
         id: review
-        # main after PR #1 (pinned to the full commit SHA)
-        uses: leonardonmariano/codeReviewAgent@f8d57bbc21630b06698cfcda99e9d00fddc399f8
+        # main after PR #2 (pinned to the full commit SHA)
+        uses: leonardonmariano/codeReviewAgent@9ed859cae45569232ae2dca0b9fea564f72c0cdc
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           anthropic-api-key: ${{ secrets.ANTHROPIC_API_KEY }}
