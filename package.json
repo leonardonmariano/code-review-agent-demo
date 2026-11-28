@@ -1,0 +1,8 @@
+{
+  "name": "code-review-agent-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Test repository for the Code Review Agent GitHub Action",
+  "main": "src/users.js",
+  "license": "MIT"
+}
